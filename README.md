@@ -167,6 +167,62 @@ there is no time limit.
 - **Plus with help:** the English board
 - **Rectangle with help:** in the size that you chose
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### The original peg game
+
+| Control | What it does |
+| --- | --- |
+| Right stick | Go to a light, starting in the middle: left and right for the letter, up and down for the number. |
+| Directional pad or left stick | Jump up, down, left or right. |
+| Left stick, across a corner | The same, one step across the corner. |
+| A | The lights that can jump. |
+| X | The lights, row by row. |
+| Y | The holes. |
+| Left bumper | The time, and how many are left. |
+
+### The extended boards
+
+| Control | What it does |
+| --- | --- |
+| Right stick | Go to a light, starting in the middle: left and right for the letter, up and down for the number. |
+| Directional pad or left stick | Jump up, down, left or right. |
+| Left stick, across a corner | The same, one step across the corner. |
+| A | The lights that can jump. |
+| B | Undo. |
+| X | The lights, row by row. |
+| Y | The holes. |
+| Left bumper | The time, and how many are left. |
+| Right bumper | Hint. |
+| Left trigger | The shape of the board. |
+| Right trigger | The same board again. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in `%APPDATA%\LED Peg Jump`.
@@ -230,6 +286,8 @@ on Linux and macOS, but that has not been tried.
 - `solver.py`: looks for good jumps, for the hints and the tests
 - `handheld.py`: keys, words, sounds and picture of the original
 - `extended.py`: the same for the other boards
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `tablesounds.py`: sounds that several games share
 - `players.py`: one running game, and the app around it
